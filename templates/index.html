@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b19">
+  <title>END3RYX WEB — сайты под заказ</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">E</span><span>END3RYX<span class="brand-muted"> / WEB</span></span></a>
+    <a class="top-link" href="#order">Оформить заказ <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> САЙТЫ ПОД ТВОЮ ИДЕЮ</div>
+      <h1>Твоя идея.<br><span>Твой сайт.</span></h1>
+      <p class="hero-copy">Опиши, что тебе нужно — соберём концепцию сайта под твои задачи, стиль и цвета.</p>
+      <div class="hero-bottom">
+        <div class="price"><strong>1 000 ₽</strong><span>за сайт по базовому предложению</span></div>
+        <a class="primary-btn" href="#order">Выбрать функционал <span>↓</span></a>
+      </div>
+      <div class="hero-lines"><span></span><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / ТВОЙ ЗАКАЗ</div><h2>Соберём твою идею</h2></div>
+        <div class="step-tag">ЗАПОЛНИ ФОРМУ <span>↘</span></div>
+      </div>
+
+      {% if success %}
+        <div class="notice success"><strong>Заявка отправлена! ✨</strong><p>Если Telegram-бот настроен правильно, заявка уже пришла владельцу. Он свяжется с тобой по указанному контакту.</p></div>
+      {% endif %}
+      {% if error %}
+        <div class="notice error"><strong>Не получилось отправить</strong><p>{{ error }}</p></div>
+      {% endif %}
+
+      <form class="order-form" action="/order" method="post">
+        <div class="form-card">
+          <div class="card-title"><span class="number">01</span><div><h3>Функционал</h3><p>Что должен уметь твой сайт?</p></div></div>
+          <textarea name="functionality" required maxlength="3000" placeholder="Например: сайт для магазина одежды, каталог товаров, кнопка связи с продавцом, раздел с отзывами…">{{ form_data.functionality if form_data else '' }}</textarea>
+        </div>
+
+        <div class="form-card">
+          <div class="card-title"><span class="number">02</span><div><h3>Цветовая палитра</h3><p>Выбери три цвета — основной, дополнительный и акцентный.</p></div></div>
+          <div class="color-pickers">
+            <label class="color-slot"><span>Основной</span><input type="color" id="color1" value="#100b19"><code id="hex1">#100B19</code></label>
+            <label class="color-slot"><span>Дополнительный</span><input type="color" id="color2" value="#6d35d4"><code id="hex2">#6D35D4</code></label>
+            <label class="color-slot"><span>Акцентный</span><input type="color" id="color3" value="#c4a5ff"><code id="hex3">#C4A5FF</code></label>
+          </div>
+          <div class="palette-label">ГОТОВЫЕ ПАЛИТРЫ</div>
+          <div class="palette-list">
+            <button type="button" class="palette active" data-colors="#100b19,#6d35d4,#c4a5ff"><span class="swatches"><i style="background:#100b19"></i><i style="background:#6d35d4"></i><i style="background:#c4a5ff"></i></span><span>Night Violet</span></button>
+            <button type="button" class="palette" data-colors="#111827,#0ea5e9,#e0f2fe"><span class="swatches"><i style="background:#111827"></i><i style="background:#0ea5e9"></i><i style="background:#e0f2fe"></i></span><span>Ice Blue</span></button>
+            <button type="button" class="palette" data-colors="#17110c,#f97316,#fde68a"><span class="swatches"><i style="background:#17110c"></i><i style="background:#f97316"></i><i style="background:#fde68a"></i></span><span>Amber</span></button>
+            <button type="button" class="palette" data-colors="#101a16,#22c55e,#bbf7d0"><span class="swatches"><i style="background:#101a16"></i><i style="background:#22c55e"></i><i style="background:#bbf7d0"></i></span><span>Emerald</span></button>
+            <button type="button" class="palette" data-colors="#1b0b12,#e11d48,#fecdd3"><span class="swatches"><i style="background:#1b0b12"></i><i style="background:#e11d48"></i><i style="background:#fecdd3"></i></span><span>Crimson</span></button>
+            <button type="button" class="palette" data-colors="#f4f4f5,#52525b,#18181b"><span class="swatches"><i style="background:#f4f4f5"></i><i style="background:#52525b"></i><i style="background:#18181b"></i></span><span>Mono</span></button>
+          </div>
+          <input type="hidden" name="colors" id="colors-value" value="Основной: #100B19; Дополнительный: #6D35D4; Акцентный: #C4A5FF">
+        </div>
+
+        <div class="form-card">
+          <div class="card-title"><span class="number">03</span><div><h3>Оформление сайта</h3><p>Опиши внешний вид, расположение блоков и настроение дизайна.</p></div></div>
+          <textarea name="design" required maxlength="3000" placeholder="Например: минималистичный тёмный сайт, крупный заголовок, карточки с закруглениями, плавные анимации…">{{ form_data.design if form_data else '' }}</textarea>
+        </div>
+
+        <div class="form-card">
+          <div class="card-title"><span class="number">04</span><div><h3>Дополнительные просьбы</h3><p>Всё, что ещё важно учесть.</p></div></div>
+          <textarea name="extra" maxlength="2000" class="short-textarea" placeholder="Референсы, нужные страницы, особые пожелания…">{{ form_data.extra if form_data else '' }}</textarea>
+        </div>
+
+        <div class="form-card">
+          <div class="card-title"><span class="number">05</span><div><h3>Как с тобой связаться?</h3><p>Telegram, телефон или другой удобный контакт.</p></div></div>
+          <input class="contact-input" type="text" name="contact" required maxlength="200" placeholder="@username или номер телефона" value="{{ form_data.contact if form_data else '' }}">
+        </div>
+
+        <div class="checkout">
+          <div class="checkout-info"><span>СТОИМОСТЬ ЗАКАЗА</span><strong>1 000 ₽</strong><p>Предоплата — <b>500 ₽</b>. Оплата проверяется вручную.</p><div class="phone-line">Номер для предоплаты: <b>{{ owner_phone }}</b></div></div>
+          <button class="submit-btn" type="submit">Отправить заявку <span>↗</span></button>
+          <p class="fineprint">Отправляя заявку, ты соглашаешься передать указанные данные владельцу для связи по заказу. Не указывай пароли, коды подтверждения или данные банковской карты.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="/"><span class="brand-mark">E</span><span>END3RYX<span class="brand-muted"> / WEB</span></span></a><span>ТВОЯ ИДЕЯ — НАШ СТАРТ.</span></footer>
+  <script>
+    const inputs = [document.getElementById('color1'), document.getElementById('color2'), document.getElementById('color3')];
+    const hexes = [document.getElementById('hex1'), document.getElementById('hex2'), document.getElementById('hex3')];
+    const hidden = document.getElementById('colors-value');
+    const names = ['Основной', 'Дополнительный', 'Акцентный'];
+    function updateColors() {
+      inputs.forEach((input, i) => hexes[i].textContent = input.value.toUpperCase());
+      hidden.value = inputs.map((input, i) => names[i] + ': ' + input.value.toUpperCase()).join('; ');
+    }
+    inputs.forEach(input => input.addEventListener('input', () => {
+      document.querySelectorAll('.palette').forEach(button => button.classList.remove('active'));
+      updateColors();
+    }));
+    document.querySelectorAll('.palette').forEach(button => button.addEventListener('click', () => {
+      const colors = button.dataset.colors.split(',');
+      inputs.forEach((input, i) => input.value = colors[i]);
+      document.querySelectorAll('.palette').forEach(item => item.classList.toggle('active', item === button));
+      updateColors();
+    }));
+    updateColors();
+  </script>
+</body>
+</html>
