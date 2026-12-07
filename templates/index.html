@@ -1,114 +1,274 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100b19">
-  <title>END3RYX WEB — сайты под заказ</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="PRIME WEB STUDIO — создание сайтов под заказ. Выбери тариф и опиши свою идею.">
+  <title>PRIME WEB STUDIO — создание сайтов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-  <div class="glow glow-one"></div><div class="glow glow-two"></div>
-  <header class="topbar">
-    <a class="brand" href="/"><span class="brand-mark">E</span><span>END3RYX<span class="brand-muted"> / WEB</span></span></a>
-    <a class="top-link" href="#order">Оформить заказ <span>↗</span></a>
+  <div class="promo">
+    <span class="promo-dot"></span>
+    ПЕРВЫЕ 3 ЗАКАЗА — БЕСПЛАТНО
+    <span class="promo-sub">на лёгкий и средний сайт · уточни наличие места у владельца</span>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#">
+      <span class="brand-icon">P</span>
+      <span>PRIME <b>WEB STUDIO</b></span>
+    </a>
+    <nav>
+      <a href="#services">Тарифы</a>
+      <a href="#order">Заказать</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <a class="header-cta" href="#order">Создать сайт <span>↗</span></a>
   </header>
 
   <main>
     <section class="hero">
-      <div class="eyebrow"><span class="pulse"></span> САЙТЫ ПОД ТВОЮ ИДЕЮ</div>
-      <h1>Твоя идея.<br><span>Твой сайт.</span></h1>
-      <p class="hero-copy">Опиши, что тебе нужно — соберём концепцию сайта под твои задачи, стиль и цвета.</p>
-      <div class="hero-bottom">
-        <div class="price"><strong>1 000 ₽</strong><span>за сайт по базовому предложению</span></div>
-        <a class="primary-btn" href="#order">Выбрать функционал <span>↓</span></a>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> WEB-ДИЗАЙН И РАЗРАБОТКА</div>
+        <h1>Твоя идея.<br>Наш <span>сайт.</span></h1>
+        <p class="hero-copy">Создадим сайт под твою задачу — от простой страницы до полноценного проекта. Выбирай уровень, рассказывай идею и оставляй заявку.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#services">Выбрать тариф <span>↘</span></a>
+          <a class="button button-ghost" href="#order">Обсудить проект</a>
+        </div>
+        <div class="hero-points">
+          <span><i>✓</i> Тёмный и светлый дизайн</span>
+          <span><i>✓</i> Адаптация под телефон</span>
+          <span><i>✓</i> Ссылка на готовый сайт</span>
+        </div>
       </div>
-      <div class="hero-lines"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="hero-art">
+        <div class="glow"></div>
+        <div class="mock-window">
+          <div class="window-bar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>your-project.site</span>
+            <span class="window-lock">●</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-nav"><b>YOUR BRAND</b><span>Главная　 О нас　 Контакты</span></div>
+            <div class="mock-label">ТВОЙ ПРОЕКТ НАЧИНАЕТСЯ ЗДЕСЬ</div>
+            <div class="mock-title">Идеи становятся<br><em>реальностью.</em></div>
+            <div class="mock-lines"><i></i><i></i></div>
+            <div class="mock-button">Узнать больше ↗</div>
+            <div class="mock-bottom"><span>DESIGN</span><span>DEVELOPMENT</span><span>YOUR VISION</span></div>
+          </div>
+        </div>
+        <div class="floating-card"><span class="floating-icon">✦</span><div><b>Твой стиль</b><small>Уникальный дизайн</small></div></div>
+        <div class="floating-price"><small>СТАРТ ОТ</small><b>1 000 ₽</b></div>
+      </div>
     </section>
 
-    <section class="order-section" id="order">
+    <section class="section services" id="services">
       <div class="section-heading">
-        <div><div class="eyebrow">01 / ТВОЙ ЗАКАЗ</div><h2>Соберём твою идею</h2></div>
-        <div class="step-tag">ЗАПОЛНИ ФОРМУ <span>↘</span></div>
+        <div><div class="eyebrow">01 / НАШИ УСЛУГИ</div><h2>Выбери свой <span>уровень</span></h2></div>
+        <p>Понятные тарифы без лишней сложности. Опиши задачу — обсудим детали перед началом работы.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-top"><span class="plan-number">01</span><span class="plan-tag">СТАРТ</span></div>
+          <h3>Лёгкий</h3>
+          <p class="plan-description">Для простых задач и первого знакомства с сайтом.</p>
+          <div class="plan-price">1 000 ₽ <small>/ проект</small></div>
+          <div class="plan-divider"></div>
+          <ul>
+            <li>✓ Одна основная страница</li>
+            <li>✓ Базовый современный дизайн</li>
+            <li>✓ Информация и контакты</li>
+            <li>✓ Адаптация под телефон</li>
+          </ul>
+          <button class="button button-plan" type="button" data-tier="light">Выбрать лёгкий <span>↗</span></button>
+        </article>
+
+        <article class="plan plan-featured">
+          <div class="popular">ПОПУЛЯРНЫЙ</div>
+          <div class="plan-top"><span class="plan-number">02</span><span class="plan-tag">БАЛАНС</span></div>
+          <h3>Средний</h3>
+          <p class="plan-description">Для проектов с несколькими разделами и дополнительными функциями.</p>
+          <div class="plan-price">1 500 ₽ <small>/ проект</small></div>
+          <div class="plan-divider"></div>
+          <ul>
+            <li>✓ Несколько разделов</li>
+            <li>✓ Более детальный дизайн</li>
+            <li>✓ Формы и кнопки</li>
+            <li>✓ Адаптация под телефон</li>
+          </ul>
+          <button class="button button-primary button-plan" type="button" data-tier="medium">Выбрать средний <span>↗</span></button>
+        </article>
+
+        <article class="plan">
+          <div class="plan-top"><span class="plan-number">03</span><span class="plan-tag">РАСШИРЕННЫЙ</span></div>
+          <h3>Сложный</h3>
+          <p class="plan-description">Для более индивидуальных проектов с дополнительной логикой.</p>
+          <div class="plan-price">2 000 ₽ <small>/ проект</small></div>
+          <div class="plan-divider"></div>
+          <ul>
+            <li>✓ Индивидуальная структура</li>
+            <li>✓ Расширенные элементы</li>
+            <li>✓ Дополнительная логика</li>
+            <li>✓ Согласование возможностей</li>
+          </ul>
+          <button class="button button-plan" type="button" data-tier="complex">Выбрать сложный <span>↗</span></button>
+        </article>
+      </div>
+      <p class="fine-print">Стоимость указана за базовый объём работ. Состав функций и возможность реализации согласуются до начала заказа.</p>
+    </section>
+
+    <section class="promo-detail">
+      <div class="promo-star">✳</div>
+      <div><span class="eyebrow">СПЕЦИАЛЬНОЕ ПРЕДЛОЖЕНИЕ</span><h2>Первые три проекта — <span>за 0 ₽</span></h2><p>Акция действует на лёгкий и средний тарифы. Место и условия необходимо подтвердить у владельца до начала работы.</p></div>
+      <a href="#order" class="button button-primary">Успеть в акцию ↗</a>
+    </section>
+
+    <section class="section order-section" id="order">
+      <div class="section-heading">
+        <div><div class="eyebrow">02 / ТВОЙ ПРОЕКТ</div><h2>Расскажешь — <span>создадим</span></h2></div>
+        <p>Заполни форму максимально подробно. Чем понятнее задача, тем легче согласовать результат.</p>
       </div>
 
       {% if success %}
-        <div class="notice success"><strong>Заявка отправлена! ✨</strong><p>Если Telegram-бот настроен правильно, заявка уже пришла владельцу. Он свяжется с тобой по указанному контакту.</p></div>
+        <div class="notice notice-success">✓ Заявка отправлена! Мы получили её в Telegram.</div>
       {% endif %}
       {% if error %}
-        <div class="notice error"><strong>Не получилось отправить</strong><p>{{ error }}</p></div>
+        <div class="notice notice-error">{{ error }}</div>
       {% endif %}
 
       <form class="order-form" action="/order" method="post">
-        <div class="form-card">
-          <div class="card-title"><span class="number">01</span><div><h3>Функционал</h3><p>Что должен уметь твой сайт?</p></div></div>
-          <textarea name="functionality" required maxlength="3000" placeholder="Например: сайт для магазина одежды, каталог товаров, кнопка связи с продавцом, раздел с отзывами…">{{ form_data.functionality if form_data else '' }}</textarea>
-        </div>
-
-        <div class="form-card">
-          <div class="card-title"><span class="number">02</span><div><h3>Цветовая палитра</h3><p>Выбери три цвета — основной, дополнительный и акцентный.</p></div></div>
-          <div class="color-pickers">
-            <label class="color-slot"><span>Основной</span><input type="color" id="color1" value="#100b19"><code id="hex1">#100B19</code></label>
-            <label class="color-slot"><span>Дополнительный</span><input type="color" id="color2" value="#6d35d4"><code id="hex2">#6D35D4</code></label>
-            <label class="color-slot"><span>Акцентный</span><input type="color" id="color3" value="#c4a5ff"><code id="hex3">#C4A5FF</code></label>
+        <div class="form-main">
+          <div class="form-block">
+            <label>01 <span>Какой сайт тебе нужен?</span></label>
+            <div class="tier-options">
+              <label class="tier-option"><input type="radio" name="tier" value="light" required><span><b>Лёгкий</b><small>1 000 ₽</small></span></label>
+              <label class="tier-option"><input type="radio" name="tier" value="medium"><span><b>Средний</b><small>1 500 ₽</small></span></label>
+              <label class="tier-option"><input type="radio" name="tier" value="complex"><span><b>Сложный</b><small>2 000 ₽</small></span></label>
+            </div>
           </div>
-          <div class="palette-label">ГОТОВЫЕ ПАЛИТРЫ</div>
-          <div class="palette-list">
-            <button type="button" class="palette active" data-colors="#100b19,#6d35d4,#c4a5ff"><span class="swatches"><i style="background:#100b19"></i><i style="background:#6d35d4"></i><i style="background:#c4a5ff"></i></span><span>Night Violet</span></button>
-            <button type="button" class="palette" data-colors="#111827,#0ea5e9,#e0f2fe"><span class="swatches"><i style="background:#111827"></i><i style="background:#0ea5e9"></i><i style="background:#e0f2fe"></i></span><span>Ice Blue</span></button>
-            <button type="button" class="palette" data-colors="#17110c,#f97316,#fde68a"><span class="swatches"><i style="background:#17110c"></i><i style="background:#f97316"></i><i style="background:#fde68a"></i></span><span>Amber</span></button>
-            <button type="button" class="palette" data-colors="#101a16,#22c55e,#bbf7d0"><span class="swatches"><i style="background:#101a16"></i><i style="background:#22c55e"></i><i style="background:#bbf7d0"></i></span><span>Emerald</span></button>
-            <button type="button" class="palette" data-colors="#1b0b12,#e11d48,#fecdd3"><span class="swatches"><i style="background:#1b0b12"></i><i style="background:#e11d48"></i><i style="background:#fecdd3"></i></span><span>Crimson</span></button>
-            <button type="button" class="palette" data-colors="#f4f4f5,#52525b,#18181b"><span class="swatches"><i style="background:#f4f4f5"></i><i style="background:#52525b"></i><i style="background:#18181b"></i></span><span>Mono</span></button>
+
+          <div class="form-block">
+            <label for="functionality">02 <span>Что должен уметь сайт? *</span></label>
+            <textarea id="functionality" name="functionality" placeholder="Например: каталог товаров, корзина, личный кабинет, форма заказа..." required maxlength="3000">{{ form_data.functionality if form_data else '' }}</textarea>
           </div>
-          <input type="hidden" name="colors" id="colors-value" value="Основной: #100B19; Дополнительный: #6D35D4; Акцентный: #C4A5FF">
+
+          <div class="form-block">
+            <label>03 <span>Цветовая палитра</span></label>
+            <div class="palette">
+              <button type="button" class="color-chip active" data-color="Чёрный и фиолетовый"><i style="background:linear-gradient(135deg,#111,#8b5cf6)"></i><span>Тёмный</span></button>
+              <button type="button" class="color-chip" data-color="Чёрный и красный"><i style="background:linear-gradient(135deg,#111,#ef4444)"></i><span>Красный</span></button>
+              <button type="button" class="color-chip" data-color="Белый и серый"><i style="background:linear-gradient(135deg,#fff,#a1a1aa)"></i><span>Светлый</span></button>
+              <button type="button" class="color-chip" data-color="Синий и голубой"><i style="background:linear-gradient(135deg,#2563eb,#67e8f9)"></i><span>Синий</span></button>
+              <button type="button" class="color-chip" data-color="На усмотрение разработчика"><i style="background:linear-gradient(135deg,#f472b6,#a78bfa,#34d399)"></i><span>На твой вкус</span></button>
+            </div>
+            <input type="hidden" name="colors" id="colors" value="Чёрный и фиолетовый">
+          </div>
+
+          <div class="form-block">
+            <label for="design">04 <span>Как сайт должен выглядеть? *</span></label>
+            <textarea id="design" name="design" placeholder="Примеры сайтов, расположение блоков, стиль, надписи..." required maxlength="3000">{{ form_data.design if form_data else '' }}</textarea>
+          </div>
+
+          <div class="form-block">
+            <label for="extra">05 <span>Дополнительные пожелания</span></label>
+            <textarea id="extra" name="extra" placeholder="Что ещё важно учесть? Необязательно." maxlength="2000">{{ form_data.extra if form_data else '' }}</textarea>
+          </div>
+
+          <div class="form-block">
+            <label for="contact">06 <span>Контакт для связи *</span></label>
+            <input id="contact" name="contact" type="text" placeholder="Telegram @username или другой контакт" required maxlength="200" value="{{ form_data.contact if form_data else '' }}">
+          </div>
         </div>
 
-        <div class="form-card">
-          <div class="card-title"><span class="number">03</span><div><h3>Оформление сайта</h3><p>Опиши внешний вид, расположение блоков и настроение дизайна.</p></div></div>
-          <textarea name="design" required maxlength="3000" placeholder="Например: минималистичный тёмный сайт, крупный заголовок, карточки с закруглениями, плавные анимации…">{{ form_data.design if form_data else '' }}</textarea>
-        </div>
-
-        <div class="form-card">
-          <div class="card-title"><span class="number">04</span><div><h3>Дополнительные просьбы</h3><p>Всё, что ещё важно учесть.</p></div></div>
-          <textarea name="extra" maxlength="2000" class="short-textarea" placeholder="Референсы, нужные страницы, особые пожелания…">{{ form_data.extra if form_data else '' }}</textarea>
-        </div>
-
-        <div class="form-card">
-          <div class="card-title"><span class="number">05</span><div><h3>Как с тобой связаться?</h3><p>Telegram, телефон или другой удобный контакт.</p></div></div>
-          <input class="contact-input" type="text" name="contact" required maxlength="200" placeholder="@username или номер телефона" value="{{ form_data.contact if form_data else '' }}">
-        </div>
-
-        <div class="checkout">
-          <div class="checkout-info"><span>СТОИМОСТЬ ЗАКАЗА</span><strong>1 000 ₽</strong><p>Предоплата — <b>500 ₽</b>. Оплата проверяется вручную.</p><div class="phone-line">Номер для предоплаты: <b>{{ owner_phone }}</b></div></div>
-          <button class="submit-btn" type="submit">Отправить заявку <span>↗</span></button>
-          <p class="fineprint">Отправляя заявку, ты соглашаешься передать указанные данные владельцу для связи по заказу. Не указывай пароли, коды подтверждения или данные банковской карты.</p>
-        </div>
+        <aside class="checkout">
+          <span class="checkout-label">ТВОЙ ЗАКАЗ</span>
+          <h3>Почти готово.</h3>
+          <p>Проверь данные и отправь заявку. Срок и детали согласуем после обсуждения проекта.</p>
+          <div class="checkout-row"><span>Тариф</span><b id="summary-tier">Не выбран</b></div>
+          <div class="checkout-row"><span>Стоимость</span><b id="summary-price">—</b></div>
+          <div class="checkout-divider"></div>
+          <div class="checkout-total"><span>Цена проекта</span><b id="total-price">Выбери тариф</b></div>
+          <button class="button button-primary submit-button" type="submit">Отправить заявку <span>↗</span></button>
+          <small class="checkout-note">Отправка заявки не означает автоматическое подтверждение заказа или предоплаты.</small>
+          <div class="secure-note">✦ <span>Мы уточним детали перед началом работы.</span></div>
+        </aside>
       </form>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <div><div class="eyebrow">03 / МНЕНИЯ КЛИЕНТОВ</div><h2>Отзывы о <span>работе</span></h2></div>
+        <p>После выполнения заказа здесь можно будет поделиться впечатлениями о проекте.</p>
+      </div>
+      <div class="reviews-placeholder">
+        <div class="review-empty-icon">✧</div>
+        <h3>Твоя оценка будет первой</h3>
+        <p>Раздел отзывов подготовлен для дальнейшего подключения публикации, редактирования и модерации.</p>
+        <div class="stars" aria-label="Пятибалльная шкала">☆ ☆ ☆ ☆ ☆</div>
+      </div>
+    </section>
+
+    <section class="support">
+      <div><div class="eyebrow">ЕСТЬ ВОПРОСЫ?</div><h2>Обсудим твой <span>проект.</span></h2><p>Если сомневаешься в тарифе — сначала опиши идею в заявке.</p></div>
+      <a class="button button-ghost" href="#order">Перейти к заявке ↗</a>
     </section>
   </main>
 
-  <footer><a class="brand" href="/"><span class="brand-mark">E</span><span>END3RYX<span class="brand-muted"> / WEB</span></span></a><span>ТВОЯ ИДЕЯ — НАШ СТАРТ.</span></footer>
+  <footer class="footer">
+    <a class="brand" href="#"><span class="brand-icon">P</span><span>PRIME <b>WEB STUDIO</b></span></a>
+    <p>Создаём сайты под идеи. © 2026 PRIME WEB STUDIO</p>
+    <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Наверх ↑</a>
+  </footer>
+
   <script>
-    const inputs = [document.getElementById('color1'), document.getElementById('color2'), document.getElementById('color3')];
-    const hexes = [document.getElementById('hex1'), document.getElementById('hex2'), document.getElementById('hex3')];
-    const hidden = document.getElementById('colors-value');
-    const names = ['Основной', 'Дополнительный', 'Акцентный'];
-    function updateColors() {
-      inputs.forEach((input, i) => hexes[i].textContent = input.value.toUpperCase());
-      hidden.value = inputs.map((input, i) => names[i] + ': ' + input.value.toUpperCase()).join('; ');
+    const prices = { light: 1000, medium: 1500, complex: 2000 };
+    const names = { light: 'Лёгкий', medium: 'Средний', complex: 'Сложный' };
+    const radios = document.querySelectorAll('input[name="tier"]');
+    const summaryTier = document.getElementById('summary-tier');
+    const summaryPrice = document.getElementById('summary-price');
+    const totalPrice = document.getElementById('total-price');
+
+    function updateTier(value) {
+      if (!prices[value]) return;
+      summaryTier.textContent = names[value];
+      summaryPrice.textContent = prices[value].toLocaleString('ru-RU') + ' ₽';
+      totalPrice.textContent = prices[value].toLocaleString('ru-RU') + ' ₽';
+      document.querySelectorAll('.plan').forEach(p => p.classList.remove('plan-selected'));
+      const card = document.querySelector('[data-tier="' + value + '"]');
+      if (card) card.closest('.plan').classList.add('plan-selected');
     }
-    inputs.forEach(input => input.addEventListener('input', () => {
-      document.querySelectorAll('.palette').forEach(button => button.classList.remove('active'));
-      updateColors();
-    }));
-    document.querySelectorAll('.palette').forEach(button => button.addEventListener('click', () => {
-      const colors = button.dataset.colors.split(',');
-      inputs.forEach((input, i) => input.value = colors[i]);
-      document.querySelectorAll('.palette').forEach(item => item.classList.toggle('active', item === button));
-      updateColors();
-    }));
-    updateColors();
+
+    radios.forEach(radio => radio.addEventListener('change', () => updateTier(radio.value)));
+
+    document.querySelectorAll('[data-tier]').forEach(button => {
+      button.addEventListener('click', () => {
+        const radio = document.querySelector('input[name="tier"][value="' + button.dataset.tier + '"]');
+        if (radio) {
+          radio.checked = true;
+          updateTier(radio.value);
+          document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    document.querySelectorAll('.color-chip').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.color-chip').forEach(b => b.classList.remove('active'));
+        button.classList.add('active');
+        document.getElementById('colors').value = button.dataset.color;
+      });
+    });
+
+    const savedTier = document.querySelector('input[name="tier"]:checked');
+    if (savedTier) updateTier(savedTier.value);
   </script>
 </body>
 </html>
+
