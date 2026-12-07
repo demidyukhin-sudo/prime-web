@@ -13,11 +13,10 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 OWNER_PHONE = os.getenv("OWNER_PHONE", "89870156589").strip()
 
 TIERS = {
-    "light": ("Лёгкий", 1000),
-    "medium": ("Средний", 1500),
-    "complex": ("Сложный", 2000),
+    "light": ("Лёгкий", 1000, 500),
+    "medium": ("Средний", 1500, 750),
+    "complex": ("Сложный", 2000, 1000),
 }
-
 
 @app.get("/")
 def index():
@@ -73,12 +72,14 @@ def order():
             form_data=fields,
         ), 503
 
-    tier_name, price = TIERS[fields["tier"]]
+    tier_name, price, prepayment = TIERS[fields["tier"]]
 
     message = (
         "🆕 НОВАЯ ЗАЯВКА — PRIME WEB STUDIO\n\n"
         f"📦 Тариф: {tier_name}\n"
-        f"💰 Стоимость: {price:,} ₽\n\n"
+        f"💰 Полная стоимость: {price:,} ₽\n"
+f"💳 Предоплата: {prepayment} ₽\n"
+f"💵 Остаток: {price - prepayment} ₽\n\n"
         f"🧩 Функционал:\n{fields['functionality']}\n\n"
         f"🎨 Цвета:\n{fields['colors'] or 'Не выбраны'}\n\n"
         f"🖥 Оформление:\n{fields['design']}\n\n"
