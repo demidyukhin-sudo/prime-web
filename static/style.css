@@ -212,3 +212,15 @@ textarea::placeholder, input::placeholder { color: #6f6b7b; }
   .footer p { order: 3; width: 100%; }
 }
 
+.plan-prepayment {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border: 1px solid #493365;
+  border-radius: 7px;
+  background: #1b1427;
+  color: #c4a8ff;
+  font: 600 11px "DM Sans", sans-serif;
+  letter-spacing: 0;
+}
+
+
